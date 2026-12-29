@@ -1,0 +1,19 @@
+# Foldery kompilacji
+Debug/
+Release/
+
+# Pliki kompilacji
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.d
+*.list
+
+# Pliki tymczasowe
+*.tmp
+*.log
+
+# Pliki obszaru roboczego Eclipse
+.metadata/

@@ -62,3 +62,11 @@ A simple embedded C project focused on controlling LEDs using push buttons, exte
 
 \[Main application code](Core/Src/main.c)
 
+
+
+\## Project Demonstration
+
+
+
+\[Watch the demonstration video](media/demo.mp4)
+
